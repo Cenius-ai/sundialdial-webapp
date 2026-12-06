@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sundialdial"
+version = "1.0.0"
+description = "Gnomon angle calculator by latitude, hourly shadow-length table and analemma correction offset"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "SundialDial" }]
+keywords = ["sundial", "gnomon", "solar", "analemma", "astronomy", "cli"]
+dependencies = []
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Astronomy",
+]
+
+[project.scripts]
+sundialdial = "sundialdial:main"
+
+[tool.setuptools]
+py-modules = ["sundialdial"]

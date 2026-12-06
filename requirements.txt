@@ -1,0 +1,11 @@
+# SundialDial has no third-party runtime or test dependencies.
+#
+# The whole tool is one file built on the Python standard library
+# (argparse, math, datetime, re, dataclasses) and the regression suite uses
+# unittest, which ships with CPython. This file exists so that
+#
+#     pip3 install -r requirements.txt
+#
+# is a valid, trivially successful step for any automated setup pipeline.
+#
+# Requires: Python 3.9 or newer (3.11 is the reference interpreter).
