@@ -82,7 +82,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-Open the repo and you'll find a complete Full-stack app application (22 files). Top-level layout: `tests/`. One command (`./install.sh`) covers dependency setup and demo-data seeding. Installation walkthrough: [`INSTALL.md`](INSTALL.md).
+Open the repo and you'll find a complete Full-stack app application (13 files). Top-level layout: `tests/`. One command (`./install.sh`) covers dependency setup and demo-data seeding. Installation walkthrough: [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
